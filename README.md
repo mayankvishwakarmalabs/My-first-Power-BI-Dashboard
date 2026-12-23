@@ -46,3 +46,7 @@ As a beginner in Data Analytics, this project is an important step in developing
 **Tools:** Microsoft Excel | Power BI
 
 **Project Type:** Data Analytics Project
+
+
+![Screenshot](https://github.com/mayankvishwakarmalabs/My-first-Power-BI-Dashboard/blob/main/Screenshot%202026-12-23%20204733.png)
+
